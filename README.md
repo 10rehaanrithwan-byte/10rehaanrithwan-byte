@@ -4,9 +4,15 @@
 
 I’m studying Management & IT at WHZ Zwickau. My background in IT administration shapes the problems I work on. When a support request arrives, which decisions can software handle, and which ones need a person?
 
-[Portfolio (EN / DE)](https://10rehaanrithwan-byte.github.io/) · [LinkedIn](https://www.linkedin.com/in/rehaan-rithwan/) · [Try the ticket triage lab](https://10rehaanrithwan-byte.github.io/triage.html)
+[Portfolio (EN / DE)](https://10rehaanrithwan-byte.github.io/) · [LinkedIn](https://www.linkedin.com/in/rehaan-rithwan/) · [Operations Lab](https://10rehaanrithwan-byte.github.io/demos/)
 
-## Featured project
+## Featured projects
+
+### [Operations Lab · First response dashboard](https://10rehaanrithwan-byte.github.io/demos/#sla)
+
+Which team misses the most support deadlines? Change the time target, inspect the 18 synthetic tickets and download the Python script to reproduce the analysis in SQLite.
+
+**Try it** — Select Network and compare 30 minutes with 15. The on-time rate drops from 80% to 40%. The pending ticket stays out of both calculations.
 
 ### [Ticket triage lab](https://10rehaanrithwan-byte.github.io/triage.html)
 
