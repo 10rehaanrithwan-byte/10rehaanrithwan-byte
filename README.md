@@ -35,6 +35,10 @@ A service desk simulator that routes a ticket to a support team and recommends a
 | [Portfolio website](https://github.com/10rehaanrithwan-byte/10rehaanrithwan-byte.github.io) | HTML, CSS, JavaScript | Bilingual site built without frameworks, analytics or cookies, hosted on GitHub Pages. |
 | [Master’s thesis (in progress)](https://bpmpatterns.org/) | BPMN, process modelling | Finding and reviewing new business process model patterns to extend the collection at bpmpatterns.org, with Prof. Ralf Laue at WHZ Zwickau. |
 
+**n8n Quickstart result:** passed with 86% overall (pass mark 70%). [View the certificate](https://learn.n8n.io/certificates/1dce37c9465b4c72bf7197a062328f60)
+
+<img src="n8n-quickstart-grade.png" alt="n8n Quickstart course progress page showing a grade of 86%, with 70% needed to pass" width="600">
+
 ## What I’m working on
 
 - **Python and REST APIs** for automating repetitive IT tasks
